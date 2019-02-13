@@ -1,4 +1,5 @@
-            Welcome to the RaspberryPiRobot wiki!
+            # Welcome to the RaspberryPiRobot wiki!
+
 
                  What does this project do?
 1. Creates a radio controlled raspberryPi in a small aluminum chassis.
